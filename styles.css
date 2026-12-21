@@ -970,30 +970,7 @@ h2.center + .intro { margin-top: -.4rem; }
   color: #8a8785;
 }
 
-.rv-in { animation: rvIn .7s var(--ease) both; }
-@keyframes rvIn {
-  from { opacity: 0; transform: translateY(24px); }
-  to   { opacity: 1; transform: none; }
-}
-
-.review-card.is-skeleton { border-style: dashed; box-shadow: none; min-height: 240px; }
-.review-card.is-skeleton .sk {
-  display: block;
-  height: 12px;
-  border-radius: 6px;
-  margin-bottom: 14px;
-  background: linear-gradient(90deg, var(--sand), #f8f5f1, var(--sand));
-  background-size: 200% 100%;
-  animation: skShimmer 1.5s linear infinite;
-}
-.review-card.is-skeleton .sk:nth-child(1) { width: 40%; }
-.review-card.is-skeleton .sk:nth-child(3) { width: 85%; }
-.review-card.is-skeleton .sk:nth-child(4) { width: 55%; }
-@keyframes skShimmer {
-  from { background-position: 200% 0; }
-  to   { background-position: -200% 0; }
-}
-
+.rv-nav[hidden] { display: none; }
 .rv-nav {
   position: absolute;
   top: 42%;
@@ -1016,14 +993,6 @@ h2.center + .intro { margin-top: -.4rem; }
 .rv-nav:disabled { opacity: .25; pointer-events: none; }
 .rv-prev { left: -20px; }
 .rv-next { right: -20px; }
-
-.reviews-status {
-  text-align: center;
-  font-size: .85rem;
-  color: #8a8785;
-  margin: 0;
-}
-.reviews-status[hidden] { display: none; }
 
 @media (max-width: 1240px) {
   .rv-prev { left: 4px; }
